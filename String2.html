@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings</title>
+</head>
+<body>
+    <h1>Strings</h1>
+    <div id="title1"></div>
+    <div id="title2"></div>
+    <div id="title3"></div>
+    <div id="title4"></div>
+</body>
+<script>
+    let str1 = "Namaskara";
+    document.getElementById("title1").innerHTML = str1;
+
+    let str2 = "Hello";
+    document.getElementById("title2").innerHTML = str1+str2;
+
+    let con = str1.concat(str2);
+    document.getElementById("title3").innerHTML = con;
+
+    let concat = str1.concat(str2).concat("World");
+    document.getElementById("title4").innerHTML = concat;
+
+    document.write("String Length "+str1.length);
+
+    let sub = str2.substring(0,3);
+    document.write("<br>substring " +sub);
+
+    let replace = str1.replace("Namaskara", "JavaScript Js");
+    document.write("<br>replace "+replace);
+
+    let lower = str1.toLowerCase();
+    document.write("<br>lower "+lower);
+
+    let upper = str1.toUpperCase();
+    document.write("<br>upper "+upper);
+</script>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings</title>
+</head>
+<body>
+    <h1>Strings</h1>
+    <div id="title"></div>
+    <div id="title1"></div>
+    <div id="title2"></div>
+    <div id="title3"></div>
+</body>
+<script>
+    let str1 = "Namaskara";
+    document.getElementById("title").innerHTML = str1;
+
+    //Concatenate : Join 2 or more string
+    let str2 = "Hello";
+    document.getElementById("title1").innerHTML = str1+str2;
+
+    let concatstr = str1.concat(str2);
+    document.getElementById("title2").innerHTML = concatstr;
+
+    //Add Values
+    let const1 = str1.concat(str2).concat("Hello");
+    document.getElementById("title3").innerHTML = const1;
+
+    //length
+    document.write("String length is :"+str1.length);
+
+    //Sub-string
+    let sub = str2.substring(0,5);
+    document.write("<b>Substring :</b> "+sub);
+
+    //Replace
+    let replacedstr = str2.replace("Hello", "Javascript");
+    document.write("<br>replced :", replacedstr);
+
+    //conver Lower Case
+    let lower = str1.toLowerCase();
+    document.write("<br>lower: ",lower);
+
+    //converted upper case
+    let upper = str1.toUpperCase();
+    document.write("<br>upper: ",upper);
+
+</script>
+</html>
